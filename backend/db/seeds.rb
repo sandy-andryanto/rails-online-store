@@ -72,7 +72,7 @@ def seed_setting
       about_section: "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut.",
       com_location: "West Java, Indonesia",
       com_phone: "+62-898-921-8470",
-      com_email: "sandy.andryanto.blade@gmail.com",
+      com_email: "sandy.andryanto.official@gmail.com",
       com_currency: "USD",
       installed: 1,
       discount_active: 1,
